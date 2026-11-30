@@ -8,6 +8,8 @@
 
 * Enlace de Exposición AV2: <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c630_upc_edu_pe/IQDOK-WMv1toTqIGPQAvIAiwAUIDAJ43HysY6Wio_pQO7wg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=vPe2gV>
 
+* Enlace de exposición de la entrega final: <https://upcedupe-my.sharepoint.com/:v:/g/personal/u201823468_upc_edu_pe/IQAV3NXannV6RriXDogXNKAaAfnOfSfAN7xi4hBzFOlQ_Ew?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=hiE8Ed>
+
 
 
 ## Anexo B. Entrevistas de Needfinding
@@ -77,7 +79,7 @@ Base de datos MySQL 8.4.11 gestionada en Aiven y conectada de forma privada a la
 
 ### Video de presentación del producto
 
-* Ver el video About the Product: <https://youtu.be/nV40EGPt8Aw>
+* Ver el video About the Product: <https://www.youtube.com/watch?v=opwAZTobsz8>
 
 ### Video de presentación del equipo
 
