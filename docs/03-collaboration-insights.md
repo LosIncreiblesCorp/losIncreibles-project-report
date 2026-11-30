@@ -98,4 +98,22 @@ El equipo continuó el flujo de trabajo con ramas `feature` para desarrollar cam
 
 *Figura: Red de ramas de GitHub durante AV2, con ramas feature integradas en develop.*
 
+## Reporte de colaboración del Trabajo Final
+
+Durante el Trabajo Final, el equipo colaboró en la documentación del Sprint 4, la preparación de evidencias y videos, y la consolidación del Project Report. Las principales contribuciones fueron:
+
+- **José Gustavo Asto:** coordinó la consolidación del informe, documentó los resultados y evidencias del Sprint 4, y actualizó el historial de versiones y el Student Outcome.
+- **Sebastián Víctor Díaz:** participó como Team Leader en la planificación del Sprint 4 y contribuyó a organizar y revisar sus resultados y evidencias para el informe.
+- **Ismael Sebastián Simón:** completó la sección About-the-Team, corrigió anexos y ajustes de exportación a PDF, y documentó la numeración de páginas.
+- **Yngrid Nahir Ruiz:** contribuyó al trabajo de IAM y Notifications documentado en el Sprint 4, incluidos los flujos de cuenta e invitaciones, y a la coordinación de esos resultados para la entrega.
+- **Jean Fabio Noriega:** colaboró en la preparación y organización de los videos y materiales audiovisuales incluidos en el informe, además de apoyar la revisión y consolidación de sus evidencias.
+
+La captura de GitHub Insights presenta cuatro perfiles en este orden: José, Sebastián Víctor, Ismael y Yngrid. Sus barras muestran aproximadamente 18, 8, 5 y 2 commits, respectivamente. El gráfico refleja las contribuciones registradas para esas cuentas; la participación de Jean en la preparación de videos y otros materiales también formó parte del trabajo colaborativo, aunque no aparece entre esos cuatro perfiles destacados.
+
+### Gráfico de colaboración del Trabajo Final
+
+![Principales colaboradores del Project Report durante el Trabajo Final](../assets/project-report-collaboration/top-committers-tf.png)
+
+*Figura: Gráfico Top committers de GitHub Insights con la cantidad aproximada de commits visible durante el Trabajo Final.*
+
 <div style="page-break-after: always;"></div>

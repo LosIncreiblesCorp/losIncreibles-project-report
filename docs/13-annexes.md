@@ -43,7 +43,7 @@
 
 * Sprint 2: <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c630_upc_edu_pe/IQD_XVhTUYmdR6-AwlPqkF1rAVeVKAK3R8NVx2AJ5A-0M30?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=XkCFOg>
 
-* Sprint 3: [Ver video del Sprint 3](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c630_upc_edu_pe/IQC9XmtuxxY9TrpuGHSsSMNlAe0-iL2rmfbyfLlpkBrtuLE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=RaVpEc) — [evidencia documentada de ejecución en el Capítulo V](10-product-implementation-validation-and-deployment.md#5235-execution-evidence-for-sprint-review).
+* Sprint 3: <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c630_upc_edu_pe/IQC9XmtuxxY9TrpuGHSsSMNlAe0-iL2rmfbyfLlpkBrtuLE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=RaVpEc> — [evidencia documentada de ejecución en el Capítulo V](10-product-implementation-validation-and-deployment.md#5235-execution-evidence-for-sprint-review).
 
 * Sprint 4: <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c630_upc_edu_pe/IQCaxMkhZAEZT4prkov9Ak8GAR0vajNsxJ8EA_ZFHxJrxJY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=MkzB5Y> — [evidencia de ejecución en el Capítulo V](10-product-implementation-validation-and-deployment.md#5245-execution-evidence-for-sprint-review).
 
@@ -87,7 +87,7 @@ Base de datos MySQL 8.4.11 gestionada en Aiven y conectada de forma privada a la
 
 ![Portada del video About-the-Team](../assets/Chapter5/about-the-team-video-thumbnail.png)
 
-El video presenta a los integrantes del equipo detrás de InstAlert. [Ver video About-the-Team](https://www.youtube.com/watch?v=ZMhPKBR7EF0).
+El video presenta a los integrantes del equipo detrás de InstAlert. <https://www.youtube.com/watch?v=ZMhPKBR7EF0>.
 
 ## Anexo G. Repositorios
 
