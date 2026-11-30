@@ -318,6 +318,12 @@ Consolidación e integración en <code>main</code> del Project Report para TB1, 
 <td>Jose Asto</td>
 <td>Actualización del enlace About-the-Product en el Capítulo V y Anexos, incorporación del video de exposición de la entrega final en el Anexo A y registro de los cambios documentales posteriores a AV2.</td>
 </tr>
+<tr>
+<td align="center">4.0.0</td>
+<td align="center">30/11/2026</td>
+<td>Jose Asto</td>
+<td>Consolidación del informe para el Trabajo Final: incorporación del Sprint Evidence 4 en el Capítulo V y Anexos</td>
+</tr>
 </tbody>
 </table>
 

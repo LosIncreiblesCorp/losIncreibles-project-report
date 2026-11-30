@@ -1676,6 +1676,8 @@ La reorganización del backend agrupa contratos de aplicación, servicios intern
 
 #### 5.2.4.5. Execution Evidence for Sprint Review.
 
+**Video de evidencia de ejecución del Sprint 4:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c630_upc_edu_pe/IQCaxMkhZAEZT4prkov9Ak8GAR0vajNsxJ8EA_ZFHxJrxJY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=MkzB5Y>
+
 
 
 Las compilaciones finales del backend 2.0.0 y frontend 3.0.0 fueron correctas. El backend no emitió errores ni advertencias. La construcción y arranque del Dockerfile se verificaron localmente.
