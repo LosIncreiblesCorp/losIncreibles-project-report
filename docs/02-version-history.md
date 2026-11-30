@@ -252,6 +252,78 @@ Consolidación e integración en <code>main</code> del Project Report para TB1, 
 <td>Jose Asto</td>
 <td>Consolidación del Project Report para AV2: incorporación del video de exposición en Anexos y orden de la tabla de contenidos conforme al enunciado, con un máximo de cuatro niveles de esquema.</td>
 </tr>
+<tr>
+<td align="center">3.1.0</td>
+<td align="center">13/11/2026</td>
+<td>Jose Asto</td>
+<td>Actualización de la portada para identificar el informe del AV2 y ajuste de la tabla de contenidos.</td>
+</tr>
+<tr>
+<td align="center">3.2.0</td>
+<td align="center">13/11/2026</td>
+<td>Jose Asto</td>
+<td>Ajuste del enlace del video About-the-Team en Anexos para presentarlo como enlace de texto.</td>
+</tr>
+<tr>
+<td align="center">3.3.0</td>
+<td align="center">13/11/2026</td>
+<td>Jose Asto</td>
+<td>Incorporación del Collaboration Insights de AV2, con resumen de contribuciones y capturas de GitHub Insights y GitFlow.</td>
+</tr>
+<tr>
+<td align="center">3.4.0</td>
+<td align="center">13/11/2026</td>
+<td>Jose Asto</td>
+<td>Revisión de la redacción del Collaboration Insights de AV2.</td>
+</tr>
+<tr>
+<td align="center">3.5.0</td>
+<td align="center">25/11/2026</td>
+<td>Jose Asto</td>
+<td>Actualización del Capítulo V para Sprint 4 con su planificación, historias de usuario, resultados y evidencias; actualización de las historias de usuario relacionadas.</td>
+</tr>
+<tr>
+<td align="center">3.6.0</td>
+<td align="center">25/11/2026</td>
+<td>Ismael Simon</td>
+<td>Corrección de anexos y ajustes a la exportación del informe a PDF.</td>
+</tr>
+<tr>
+<td align="center">3.7.0</td>
+<td align="center">25/11/2026</td>
+<td>Ismael Simon</td>
+<td>Compleción de la sección About-the-Team en References.</td>
+</tr>
+<tr>
+<td align="center">3.8.0</td>
+<td align="center">26/11/2026</td>
+<td>Sebastián Díaz</td>
+<td>Ajuste de enlaces indicados para que se presenten como URLs visibles en el informe.</td>
+</tr>
+<tr>
+<td align="center">3.9.0</td>
+<td align="center">26/11/2026</td>
+<td>Ismael Simon</td>
+<td>Documentación de la numeración de páginas del PDF en el README del informe.</td>
+</tr>
+<tr>
+<td align="center">3.10.0</td>
+<td align="center">29/11/2026</td>
+<td>Jose Asto</td>
+<td>Actualización de las conclusiones del informe.</td>
+</tr>
+<tr>
+<td align="center">3.11.0</td>
+<td align="center">30/11/2026</td>
+<td>Jose Asto</td>
+<td>Actualización del enlace About-the-Product en el Capítulo V y Anexos, incorporación del video de exposición de la entrega final en el Anexo A y registro de los cambios documentales posteriores a AV2.</td>
+</tr>
+<tr>
+<td align="center">4.0.0</td>
+<td align="center">30/11/2026</td>
+<td>Jose Asto</td>
+<td>Consolidación del informe para el Trabajo Final: incorporación del Sprint Evidence 4 en el Capítulo V y Anexos</td>
+</tr>
 </tbody>
 </table>
 
