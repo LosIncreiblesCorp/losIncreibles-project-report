@@ -43,7 +43,9 @@
 
 ## Anexo D. Evaluación heurística
 
-* [Evaluación heurística de InstAlert realizada por Grupo Creatividad](10-product-implementation-validation-and-deployment.md#533-evaluaciones-según-heurísticas)
+Evaluación heurística de InstAlert realizada por Grupo Creatividad:
+
+https://github.com/LosIncreiblesCorp/losIncreibles-project-report/blob/main/docs/10-product-implementation-validation-and-deployment.md#533-evaluaciones-según-heurísticas
 
 \clearpage
 
