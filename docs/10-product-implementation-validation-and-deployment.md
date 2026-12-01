@@ -2337,8 +2337,20 @@ Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
 
 ## 5.4. Video About-the-Product.
 
-En esta sección se presenta el video publicitario de InstAlert, el cual permite conocer de manera visual y resumida las principales funcionalidades del sistema, su propuesta de valor y la experiencia de usuario que ofrece. El video destaca cómo InstAlert contribuye a mejorar la seguridad en establecimientos comerciales mediante alertas rápidas, reportes de incidentes y mapas de zonas de riesgo, facilitando la comunicación y la respuesta oportuna ante situaciones de emergencia.
+El video de presentación de InstAlert está dirigido a los visitantes de la Landing Page y a los usuarios de la aplicación. Presenta la propuesta de valor y el modelo de suscripción para establecimientos comerciales, junto con las principales funcionalidades del producto: alertas de emergencia, registro y consulta de incidentes, mapas de zonas de riesgo y gestión del personal.
 
-**Video About-the-Product Link:** https://www.youtube.com/watch?v=opwAZTobsz8
+Mediante una demostración visual y un lenguaje claro y cercano, el video explica cómo utilizar estas funcionalidades para apoyar la comunicación entre comercios y la coordinación ante situaciones de riesgo.
 
-![Video About-the-Product](../assets/Chapter5/sprint-3-product-video-evidence.png)
+![Captura del video About-the-Product de InstAlert](../assets/Chapter5/sprint-3-product-video-evidence.png)
+
+*Nota. Captura del video de presentación del producto InstAlert.*
+
+**Versión publicada en Microsoft Stream:**
+
+https://upcedupe-my.sharepoint.com/personal/u201823468_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu201823468%5Fupc%5Fedu%5Fpe%2FDocuments%2FApps%20Web%2FAbout%20The%20Product%2Emp4
+
+**Versión publicada en YouTube:**
+
+https://www.youtube.com/watch?v=opwAZTobsz8
+
+**Duración total:** 3:08
