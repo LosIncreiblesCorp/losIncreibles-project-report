@@ -3,3 +3,5 @@
 /.tools/
 __pycache__/
 /config/runtime.local.json
+config.bat
+node_modules
