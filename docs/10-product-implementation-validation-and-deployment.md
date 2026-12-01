@@ -16,7 +16,7 @@ La gestión de proyectos es un aspecto esencial en el desarrollo de software, ya
 
 Jira (SaaS):
 
-Jira es una plataforma de gestión de proyectos utilizada principalmente en el desarrollo de software y en equipos que trabajan con metodologías ágiles como Scrum y Kanban. La herramienta permite organizar Sprints, supervisar el progreso de las tareas y generar informes sobre el rendimiento del equipo, contribuyendo a una mejor planificación y gestión del trabajo.
+Jira es una plataforma de gestión de proyectos utilizada principalmente en el desarrollo de software y en equipos que trabajan con el marco de trabajo Scrum y el método Kanban. La herramienta permite organizar Sprints, supervisar el progreso de las tareas y generar informes sobre el rendimiento del equipo, contribuyendo a una mejor planificación y gestión del trabajo.
 
 https://www.atlassian.com/es/software/jira
 
@@ -70,7 +70,7 @@ https://miro.com/
 
 Figma:
 
-Figma es una herramienta de diseño colaborativo en la nube que permite crear interfaces, prototipos y diseños interactivos. Su funcionamiento en línea facilita que los integrantes de un equipo puedan editar, revisar y comentar los diseños en tiempo real, incluso trabajando desde diferentes lugares. Además, resulta especialmente útil en metodologías ágiles, donde las actividades de diseño y desarrollo se realizan de manera paralela.
+Figma es una herramienta de diseño colaborativo en la nube que permite crear interfaces, prototipos y diseños interactivos. Su funcionamiento en línea facilita que los integrantes de un equipo puedan editar, revisar y comentar los diseños en tiempo real, incluso trabajando desde diferentes lugares. Además, resulta especialmente útil en equipos que trabajan con enfoques ágiles, donde las actividades de diseño y desarrollo se realizan de manera paralela.
 
 https://www.figma.com/es-la/
 
@@ -250,7 +250,7 @@ Markdown será utilizado para la elaboración y estructuración de la documentac
 
 ### 5.1.2. Source Code Management.
 
-La administración del código fuente es un pilar esencial para el trabajo colaborativo en el desarrollo de InstAlert. En este apartado se define el modelo de organización y control de versiones utilizado por el equipo mediante GitHub y el flujo de trabajo GitFlow. Esta configuración permite mantener el código fuente y la documentación estructurados, trazables y organizados durante el ciclo de vida del proyecto.
+La administración del código fuente es un pilar esencial para el trabajo colaborativo en el desarrollo de InstAlert. En esta sección se define el modelo de organización y control de versiones utilizado por el equipo mediante GitHub y el flujo de trabajo GitFlow. Esta configuración permite mantener el código fuente y la documentación estructurados, trazables y organizados durante el ciclo de vida del proyecto.
 
 Asimismo, se establecen las convenciones utilizadas para la creación de ramas, la escritura de mensajes de confirmación y la gestión de versiones mediante Semantic Versioning.
 
@@ -389,7 +389,7 @@ _Convenciones de Formato y Arquitectura:_
 
 - **Indentación:** 2 espacios por nivel.
 - **Sintaxis:** Dejar un espacio antes de la llave de apertura `{` y colocar la llave de cierre `}` en una nueva línea. Escribir cada declaración en su propia línea, terminando con punto y coma `;`.
-- **Nomenclatura:** Adoptar la metodología BEM (Block, Element, Modifier) para las clases, utilizando guiones bajos dobles para elementos y guiones medios dobles para modificadores (ej. `.card`, `.card__title`, `.card--highlighted`).
+- **Nomenclatura:** Adoptar la convención de nomenclatura BEM (Block, Element, Modifier) para las clases, utilizando guiones bajos dobles para elementos y guiones medios dobles para modificadores (ej. `.card`, `.card__title`, `.card--highlighted`).
 - **Orden de propiedades:** Agrupar propiedades lógicamente: Posicionamiento, Modelo de caja (Box model), Tipografía, Aspecto visual (Colores, fondos) y Animaciones.
 - **Especificidad y Anidamiento:** Evitar anidar selectores más de 3 niveles de profundidad. Restringir estrictamente el uso de `!important`.
 - **Variables:** Utilizar Custom Properties (variables CSS) en la raíz (`:root`) para colores de la marca, tipografías y espaciados estandarizados.
@@ -606,7 +606,7 @@ El alcance desarrollado incluye la estructura base, navegación global, la secci
 
 **Evidencia visual:**
 
-A continuación, se presentan capturas de las principales vistas y componentes implementados durante el Sprint 1, junto con el responsable principal de cada apartado según la distribución del repositorio.
+A continuación, se presentan capturas de las principales vistas y componentes implementados durante el Sprint 1, junto con el responsable principal de cada vista o componente según la distribución del repositorio.
 
 **1. Estructura base, Navegación, Hero y Beneficios**
 
@@ -676,7 +676,7 @@ Dado que el alcance de este Sprint se limitó a la presentación web estática, 
 
 **2. Habilitación y Configuración de GitHub Pages**
 
-- Se activó el servicio de alojamiento estático desde el apartado de configuración (Configuración > Páginas) del repositorio.
+- Se activó el servicio de alojamiento estático desde la sección de configuración (Configuración > Páginas) del repositorio.
 - Se definió la rama main y el directorio raíz (/root) como el entorno de origen para la lectura de los archivos a publicar.
 - Mediante esta configuración, el sitio web quedó expuesto de forma segura y pública en la siguiente URL de producción: https://losincreiblescorp.github.io/InstAlert-LandingPage/
 
