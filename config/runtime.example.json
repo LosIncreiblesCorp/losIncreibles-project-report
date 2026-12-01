@@ -1,0 +1,5 @@
+{
+  "python": "python",
+  "pandoc": "pandoc",
+  "engine": "weasyprint"
+}

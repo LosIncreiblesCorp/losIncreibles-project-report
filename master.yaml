@@ -1,0 +1,34 @@
+from: gfm
+to: html5
+standalone: true
+file-scope: true
+input-files:
+- build/sources/01-cover.md
+- build/sources/02-version-history.md
+- build/sources/03-collaboration-insights.md
+- build/sources/04-table-of-contents.md
+- build/sources/05-student-outcome.md
+- build/sources/06-introduction.md
+- build/sources/07-requirements-elicitation-and-analysis.md
+- build/sources/08-requirements-specification.md
+- build/sources/09-product-design.md
+- build/sources/10-product-implementation-validation-and-deployment.md
+- build/sources/11-conclusions.md
+- build/sources/12-references.md
+- build/sources/13-annexes.md
+resource-path:
+- .
+- docs
+- assets
+- build/media
+output-file: build/InstAlert-Informe-Trabajo-Final.raw.pdf
+pdf-engine: weasyprint
+filters:
+- config/report.lua
+css:
+- config/print.css
+highlight-style: tango
+number-sections: false
+metadata:
+  pagetitle: InstAlert - Informe del Trabajo Final
+  lang: es

@@ -1,0 +1,56 @@
+{
+  "pages": 352,
+  "converted_links": 409,
+  "direct_internal_links": 409,
+  "blank_pages": [],
+  "missing_page_numbers": [],
+  "index_start_page": 11,
+  "rendered_raster_image_occurrences": 324,
+  "annexes": [
+    {
+      "anexo": "A",
+      "page": 346
+    },
+    {
+      "anexo": "B",
+      "page": 347
+    },
+    {
+      "anexo": "C",
+      "page": 348
+    },
+    {
+      "anexo": "D",
+      "page": 349
+    },
+    {
+      "anexo": "E",
+      "page": 350
+    },
+    {
+      "anexo": "F",
+      "page": 351
+    },
+    {
+      "anexo": "G",
+      "page": 352
+    }
+  ],
+  "text_matches_approved_pdf": true,
+  "pixel_match_sample_pages": {
+    "1": true,
+    "2": true,
+    "11": true,
+    "35": true,
+    "349": true,
+    "352": true
+  },
+  "documents": 13,
+  "unique_images": 349,
+  "image_occurrences": 354,
+  "svg_occurrences": 30,
+  "external_images_bundled": 48,
+  "pandoc": "3.14",
+  "pdf_engine": "WeasyPrint 70.0",
+  "scope": "Build verified locally; not a PDF/A or PDF/UA certification."
+}

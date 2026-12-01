@@ -20,45 +20,23 @@ Repositorio de documentación de InstAlert. El informe reúne la investigación,
 
 ## Exportar a PDF con Pandoc
 
-Instala [Pandoc](https://pandoc.org/installing.html) y comprueba que `pandoc --version` funcione en una nueva ventana de PowerShell. Si usas una copia portátil, indica su ruta completa en `$pandoc`.
+La configuración final está en `master.yaml`. Incluye el índice con páginas y
+enlaces funcionales, numeración al pie, imágenes, tablas con anchos ajustados y
+saltos entre anexos. El índice se imprime en negro y los enlaces del contenido en azul.
 
-Desde la raíz del repositorio, ejecuta en PowerShell:
+Después de instalar las herramientas y configurar sus rutas según
+[las instrucciones de exportación](config/EXPORTACION.md), ejecutar desde la raíz:
 
 ```powershell
-$pandoc = 'pandoc'
-# Para una copia portátil, reemplaza la línea anterior por la ruta real a pandoc.exe.
-if (-not (Get-Command $pandoc -ErrorAction SilentlyContinue)) {
-    throw 'Pandoc no se encuentra. Instálalo o configura $pandoc con la ruta completa a pandoc.exe.'
-}
-Set-Location docs
-$capitulos = (Get-ChildItem -File '[0-9][0-9]-*.md' | Sort-Object Name).Name
-$salida = Join-Path $PWD 'instalert-report.html'
-$estiloImpresion = @'
-<style>
-@page {
-  size: A4;
-  margin: 12mm;
-
-  @bottom-center {
-    content: counter(page);
-    font-family: Arial, sans-serif;
-    font-size: 9pt;
-    color: #333;
-  }
-}
-</style>
-'@
-$archivoEstilo = New-TemporaryFile
-try {
-    [IO.File]::WriteAllText($archivoEstilo.FullName, $estiloImpresion)
-    & $pandoc --from=gfm --to=html5 --standalone --metadata 'pagetitle:InstAlert' --lua-filter=pandoc-annexes.lua --include-in-header=$($archivoEstilo.FullName) $capitulos -o $salida
-    if ($LASTEXITCODE -ne 0) { throw 'Pandoc no pudo exportar el informe.' }
-} finally {
-    Remove-Item -LiteralPath $archivoEstilo.FullName
-}
-Start-Process $salida
+powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
 
-Abre el HTML en **Chrome 131 o posterior**. Pulsa **Ctrl+P**, elige **Guardar como PDF** y selecciona papel **A4** y márgenes **Predeterminados**. En **Más configuraciones**, desmarca **Encabezados y pies de página**. Así se quita la ruta local que agrega el navegador y se conserva el número de página centrado que añade el estilo de impresión del comando. [Compatibilidad de impresión en Chrome](https://developer.chrome.com/blog/print-margins)
+El PDF final se guarda en `build/InstAlert-Informe-Trabajo-Final.pdf`. No requiere
+imprimir desde Chrome. El script genera copias de impresión y conserva los
+Markdown originales de `docs/`. Las 48 imágenes externas de esta versión están
+guardadas en `assets/export-media/` con hashes de verificación, para evitar fallos
+del alojamiento externo.
 
-El filtro de Pandoc aplica los saltos de página de los anexos y conserva sus enlaces internos. El archivo generado `docs/instalert-report.html` queda junto a los capítulos para que carguen las imágenes. Puedes eliminar ese archivo después de guardar el PDF.
+Las dependencias están fijadas en `config/requirements.txt`. Las rutas particulares
+de cada equipo se configuran en `config/runtime.local.json`, que se excluye de Git.
+Los resultados se registran en `build/verification.json` y `build/image-manifest.json`.

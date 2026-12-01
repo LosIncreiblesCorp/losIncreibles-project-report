@@ -1,0 +1,49 @@
+@page { size: A4; margin: 18mm 15mm 18mm; @bottom-center { content: counter(page); font: 9pt Arial; color: #000; } }
+@page:first { @bottom-center { content: none; } }
+html { font-family: Arial, sans-serif; font-size: 10pt; line-height: 1.35; color: #000; }
+body { margin:0; padding:0; max-width:none; }
+h1 { font-size:18pt; color:#000; margin:0 0 7mm; }
+h2 { font-size:14pt; color:#000; margin-top:6mm; }
+h3 { font-size:11.5pt; margin-top:5mm; }
+h1,h2,h3,h4,h5,h6 { break-after:avoid; }
+p,li { orphans:3; widows:3; }
+img { max-width:100% !important; max-height:235mm; height:auto !important; object-fit:contain; }
+table { width:100% !important; table-layout:fixed; border-collapse:collapse; font-size:8.5pt; line-height:1.25; margin:3mm 0; }
+th,td { border:0.4pt solid #777; padding:1.6mm; vertical-align:top; overflow-wrap:anywhere; }
+th { background:#fff; font-weight:bold; }
+thead { display:table-header-group; }
+tr { break-inside:avoid; }
+a { color:#000; text-decoration:none; overflow-wrap:anywhere; }
+pre { font:7.5pt Consolas,monospace; white-space:pre-wrap; overflow-wrap:anywhere; background:#f2f4f6; padding:3mm; }
+code { font-family:Consolas,monospace; overflow-wrap:anywhere; }
+.document-toc { font-size:9pt; }
+.document-toc > div { margin:1.2mm 0; break-inside:avoid; }
+.document-toc a { display:block; }
+.document-toc a::after { content:leader('.') target-counter(attr(href),page); }
+.toc-level-1 { font-weight:bold; margin-top:3mm !important; }
+.toc-level-2 { padding-left:4mm; }
+.toc-level-3 { padding-left:8mm; }
+.cover { text-align:center; font-size:11pt; }
+.cover table { width:90% !important; margin:5mm auto; font-size:9pt; }
+.cover img { max-height:25mm; width:auto; }
+.outcome { margin-bottom:6mm; }
+.outcome .actions { font-size:9pt; }
+
+/* Formal monochrome print. Keep diagrams and screenshots in original colors. */
+h1,h2,h3,h4,h5,h6,p,li,th,td,a,code,pre { color:#000 !important; }
+pre,code,pre span,code span { color:#000 !important; background:transparent !important; }
+th { background:#fff !important; }
+.version-table { font-size:9pt; }
+.version-table th { text-align:center; }
+.interview-table th,.interview-table td { text-align:left; word-break:normal; }
+.interview-table th:first-child,.interview-table td:first-child { overflow-wrap:normal; font-weight:bold; }
+.interview-table img { max-height:55mm; }
+
+.version-table th:first-child { white-space:nowrap; }
+.interview-table tbody tr:nth-child(-n+5) { break-after:avoid; }
+
+/* Enlaces distinguibles; el texto general conserva su color negro. */
+a, a:visited, a code, a span { color:#0563c1 !important; }
+
+/* El índice conserva navegación, con presentación en negro. */
+.document-toc a, .document-toc a:visited, .document-toc a span, .document-toc a::after { color:#000 !important; }
