@@ -2,7 +2,6 @@
 # Contenido
 
 - [STUDENT OUTCOME](05-student-outcome.md#student-outcome)
-  - [Conclusión general](05-student-outcome.md#conclusión-general)
 
 - [CAPÍTULO I: INTRODUCCIÓN](06-introduction.md#capítulo-i-introducción)
   - [1.1. Startup Profile](06-introduction.md#11-startup-profile)
