@@ -266,7 +266,7 @@ El segmento objetivo de InstAlert abarca a la gran mayoría del ecosistema empre
 
 <p align="center">
   <img src="../assets/Chapter1/Graphics/DigitalizacionDeMypes.png" alt="Brecha Digital MYPEs" width="600"><br>
-  <i>Nota: Elaboración propia a partir de estimaciones de PRODUCE. Gráfico generado con la librería Matplotlib en Python.</i>
+  <i>Nota: Elaboración propia a partir de estimaciones de PRODUCE. Gráfico generado con la biblioteca Matplotlib en Python.</i>
 </p>
 
 **2. Masificación del Smartphone como Herramienta Clave**
@@ -278,7 +278,7 @@ El perfil comportamental del comerciante evidencia que el smartphone es el canal
 
 <p align="center">
   <img src="../assets/Chapter1/Graphics/AdopcionDeSmartphones.png" alt="Adopción de Smartphones" width="600"><br>
-  <i>Nota: Elaboración propia a partir de datos de CEPLAN y OSIPTEL. Gráfico generado con la librería Matplotlib en Python.</i>
+  <i>Nota: Elaboración propia a partir de datos de CEPLAN y OSIPTEL. Gráfico generado con la biblioteca Matplotlib en Python.</i>
 </p>
 
 **3. Impacto de la Extorsión en la Sostenibilidad**
@@ -290,5 +290,5 @@ El temor del segmento 1 (dueños de locales) está fundamentado en el grave impa
 
 <p align="center">
   <img src="../assets/Chapter1/Graphics/ImpactoDeExtorsiones.png" alt="Impacto de la Extorsión" width="600"><br>
-  <i>Nota: Elaboración propia a partir del estudio fenomenológico de Ríos (2024). Gráfico generado con la librería Matplotlib en Python.</i>
+  <i>Nota: Elaboración propia a partir del estudio fenomenológico de Ríos (2024). Gráfico generado con la biblioteca Matplotlib en Python.</i>
 </p>
