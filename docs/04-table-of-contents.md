@@ -115,9 +115,10 @@
     - [5.3.3. Evaluaciones según heurísticas](10-product-implementation-validation-and-deployment.md#533-evaluaciones-según-heurísticas)
   - [5.4. Video About-the-Product](10-product-implementation-validation-and-deployment.md#54-video-about-the-product)
 
-- [Conclusiones](11-conclusions.md#conclusiones)
-  - [Conclusiones y recomendaciones](11-conclusions.md#conclusiones-y-recomendaciones)
-- [Video About-the-Team](12-references.md#video-about-the-team)
+- [Conclusions and Recommendations](11-conclusions.md#conclusions-and-recommendations)
+  - [Conclusiones](11-conclusions.md#conclusiones)
+  - [Recomendaciones](11-conclusions.md#recomendaciones)
+  - [Video About-the-Team](11-conclusions.md#video-about-the-team)
 - [Bibliografía](12-references.md#bibliografía)
 - [Anexos](13-annexes.md#anexos)
   - [Anexo A. Videos de Exposiciones](13-annexes.md#anexo-a-videos-de-exposiciones)
