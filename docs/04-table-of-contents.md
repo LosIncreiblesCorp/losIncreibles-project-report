@@ -115,9 +115,10 @@
     - [5.3.3. Evaluaciones según heurísticas](10-product-implementation-validation-and-deployment.md#533-evaluaciones-según-heurísticas)
   - [5.4. Video About-the-Product](10-product-implementation-validation-and-deployment.md#54-video-about-the-product)
 
-- [Conclusions and Recommendations](11-conclusions.md#conclusions-and-recommendations)
-  - [Conclusiones](11-conclusions.md#conclusiones)
-  - [Recomendaciones](11-conclusions.md#recomendaciones)
+- [Conclusiones](11-conclusions.md#conclusiones)
+  - [Conclusiones y recomendaciones](11-conclusions.md#conclusiones-y-recomendaciones)
+    - [Conclusiones](11-conclusions.md#conclusiones-1)
+    - [Recomendaciones](11-conclusions.md#recomendaciones)
   - [Video About-the-Team](11-conclusions.md#video-about-the-team)
 - [Bibliografía](12-references.md#bibliografía)
 - [Anexos](13-annexes.md#anexos)
@@ -134,7 +135,6 @@
     - [Versiones de código desplegadas](13-annexes.md#versiones-de-código-desplegadas)
     - [Evidencia histórica del Sprint 2](13-annexes.md#evidencia-histórica-del-sprint-2)
     - [Video de presentación del producto](13-annexes.md#video-de-presentación-del-producto)
-    - [Video de presentación del equipo](13-annexes.md#video-de-presentación-del-equipo)
   - [Anexo G. Repositorios](13-annexes.md#anexo-g-repositorios)
 
 
