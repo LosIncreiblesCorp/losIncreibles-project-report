@@ -81,7 +81,8 @@ Base de datos MySQL 8.4.11 gestionada en Aiven y conectada de forma privada a la
 
 ### Video de presentación del producto
 
-* Ver el video About the Product: <https://www.youtube.com/watch?v=opwAZTobsz8>
+* Ver el video About the Product en Youtube: <https://www.youtube.com/watch?v=opwAZTobsz8>
+* Ver el video About the Product en Microsoft Stream: <https://upcedupe-my.sharepoint.com/personal/u201823468_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu201823468%5Fupc%5Fedu%5Fpe%2FDocuments%2FApps%20Web%2FAbout%20The%20Product%2Emp4>
 
 ### Video de presentación del equipo
 
