@@ -52,6 +52,7 @@ El video reúne la retrospectiva del equipo de InstAlert y los testimonios de su
 **Versión publicada en YouTube:**
 
 https://www.youtube.com/watch?v=ZMhPKBR7EF0
+
 **Versión publicada en Microsoft Stream:**
 
 https://upcedupe-my.sharepoint.com/:v:/g/personal/u201823468_upc_edu_pe/IQBIaJLirI88Rr_KEMEVocVrATvzTWLxP14lam1rgnNpLFE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=EBmHz5
