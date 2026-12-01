@@ -651,8 +651,10 @@ _Desarrollado por: Yngrid Nahir Ruiz Villegas_
 **Video de la revisión del Sprint:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c630_upc_edu_pe/IQDDu4coMfEFS5u3PVPylCcgAWrLM56l0VTYYK_eO1OWuSk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=ChGf3N
 
 5.2.1.6. Services Documentation Evidence for Sprint Review.
+
 Durante el Sprint 1, el equipo se centró en la ideación, el diseño, el desarrollo y el despliegue de la página de aterrizaje de InstAlert. El alcance no incluyó la implementación de servicios web ni de una API REST, por lo que en esa etapa no había endpoints disponibles para documentar con OpenAPI. La documentación de la API se planificó para los siguientes Sprints, conforme se implementaran sus endpoints.
 Repositorio destinado a los servicios web de InstAlert:
+
 https://github.com/LosIncreiblesCorp/Instalert-BackEnd
 
 | **End Point** | **Funciones**                                                                                                                 |
