@@ -1310,10 +1310,10 @@ Como evidencia complementaria, la siguiente captura del entorno aislado del 10/1
 
 La API publica su contrato OpenAPI y lo presenta mediante Scalar:
 
-- Referencia Scalar desplegada — `https://instalert-backend-yqe9.onrender.com/scalar/`.
-- Documento OpenAPI JSON — `https://instalert-backend-yqe9.onrender.com/openapi/v1.json`.
-- [Repositorio de Web Services](https://github.com/LosIncreiblesCorp/Instalert-BackEnd).
-- Documentación e infraestructura publicadas en [d694d23](https://github.com/LosIncreiblesCorp/Instalert-BackEnd/commit/d694d238ee04de2c4b519a11e91a7fb08bebc86b) y corrección del servidor relativo de Scalar en [0c66de7](https://github.com/LosIncreiblesCorp/Instalert-BackEnd/commit/0c66de779e0a5a25d4cea6ab55a43b4bfe26d492).
+- Referencia Scalar desplegada: https://instalert-backend-yqe9.onrender.com/scalar/
+- Documento OpenAPI JSON: https://instalert-backend-yqe9.onrender.com/openapi/v1.json
+- Repositorio de servicios web: https://github.com/LosIncreiblesCorp/Instalert-BackEnd
+- Documentación e infraestructura publicadas en el commit d694d23 y corrección del servidor relativo de Scalar en el commit 0c66de7.
 
 El documento desplegado expone **62 operaciones HTTP**, contadas como combinación de verbo y ruta. **55 corresponden al alcance aceptado y soporte de salud**
 
