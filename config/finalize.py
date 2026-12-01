@@ -4,6 +4,8 @@ from datetime import datetime
 import json, sys
 import pymupdf as fitz
 
+import utils.transport
+import utils.session
 source=Path(sys.argv[1])
 output=Path(sys.argv[2]) if len(sys.argv)>2 else source
 output.parent.mkdir(parents=True,exist_ok=True)
