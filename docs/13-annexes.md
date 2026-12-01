@@ -1,3 +1,5 @@
+\clearpage
+
 # Anexos
 
 ## Anexo A. Videos de Exposiciones
@@ -12,6 +14,8 @@
 
 
 
+\clearpage
+
 ## Anexo B. Entrevistas de Needfinding
 
 * Enlace general de las entrevistas de Needfinding: <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c630_upc_edu_pe/IQBrqsJSVffgSaS2KT2RC4_yAbMjSfUL3AXeUaYltiDsDoU?e=GPJvVF>
@@ -24,6 +28,8 @@
 
 
 
+\clearpage
+
 ## Anexo C. Entrevistas de validación del Sprint 3
 
 * Segmento 1 — Administradores: María Rocío de los Ángeles — <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c630_upc_edu_pe/IQDai321wS-vQI5NkwqzffbFAXzp9qMoHxmiW24EyAcCOvA?e=bFRsDw>
@@ -33,9 +39,13 @@
 * Segmento 2 — Personal operativo: Carol Juliana Montenegro Izquierdo — <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c630_upc_edu_pe/IQDvP5TKmSk_TLsAtGPOdS5lAd9DDPyxtxPe-1W3nFx0nrY?e=DG2LHg>
 * Segmento 2 — Personal operativo: Natalia Tarrillo — <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c630_upc_edu_pe/IQD68cRq-kvTS7_eY1zC5UBlAS3K_fwehZNaR4SP538y6C4?e=FQjYcr>
 
+\clearpage
+
 ## Anexo D. Evaluación heurística
 
 * [Evaluación heurística de InstAlert realizada por Grupo Creatividad](10-product-implementation-validation-and-deployment.md#533-evaluaciones-según-heurísticas)
+
+\clearpage
 
 ## Anexo E. Evidencias de ejecución
 
@@ -46,6 +56,8 @@
 * Sprint 3: <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c630_upc_edu_pe/IQC9XmtuxxY9TrpuGHSsSMNlAe0-iL2rmfbyfLlpkBrtuLE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=RaVpEc> — [evidencia documentada de ejecución en el Capítulo V](10-product-implementation-validation-and-deployment.md#5235-execution-evidence-for-sprint-review).
 
 * Sprint 4: <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c630_upc_edu_pe/IQCaxMkhZAEZT4prkov9Ak8GAR0vajNsxJ8EA_ZFHxJrxJY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=MkzB5Y> — [evidencia de ejecución en el Capítulo V](10-product-implementation-validation-and-deployment.md#5245-execution-evidence-for-sprint-review).
+
+\clearpage
 
 ## Anexo F. Productos desplegados
 
@@ -83,6 +95,8 @@ Base de datos MySQL 8.4.11 gestionada en Aiven y conectada de forma privada a la
 
 * Ver el video About the Product en Youtube: <https://www.youtube.com/watch?v=opwAZTobsz8>
 * Ver el video About the Product en Microsoft Stream: <https://upcedupe-my.sharepoint.com/personal/u201823468_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu201823468%5Fupc%5Fedu%5Fpe%2FDocuments%2FApps%20Web%2FAbout%20The%20Product%2Emp4>
+
+\clearpage
 
 ## Anexo G. Repositorios
 
