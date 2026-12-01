@@ -8,7 +8,7 @@ Asimismo, las Style Guidelines sirven como referencia para el equipo durante las
 
 ### 4.1.1. General Style Guidelines
 
-Los General Style Guidelines establecen las características visuales utilizadas en InstAlert. En este apartado se presentan las definiciones correspondientes a la tipografía, colores y componentes principales de la plataforma.
+Los General Style Guidelines establecen las características visuales utilizadas en InstAlert. En esta sección se presentan las definiciones correspondientes a la tipografía, colores y componentes principales de la plataforma.
 
 <p align="center">
   <img src="../assets/Chapter4/InstAlert_Design_System_1.png" alt="Desing_System" width="700"><br>
@@ -177,7 +177,7 @@ Para el Landing Page, se definieron las siguientes secciones:
 | **Sobre Nosotros** | Contiene información relacionada con el equipo o proyecto InstAlert.    |
 
 
-Nota: La tabla muestra los apartados de navegación definidos para el Landing Page de InstAlert.
+Nota: La tabla muestra las secciones de navegación definidas para el Landing Page de InstAlert.
 
 Para la aplicación web, la navegación se organiza a partir del dashboard y de las funciones disponibles para los usuarios:
 
@@ -189,7 +189,7 @@ Para la aplicación web, la navegación se organiza a partir del dashboard y de 
 | **Personal**       | Permite consultar la información del personal del negocio.            |
 | **Más**            | Agrupa opciones adicionales como suscripción y perfil de negocio.     |
 
-Nota: La tabla muestra los apartados principales de navegación de la aplicación web de InstAlert.
+Nota: La tabla muestra las opciones principales de navegación de la aplicación web de InstAlert.
 
 ## 4.3. Landing Page UI Design
 
